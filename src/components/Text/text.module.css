@@ -1,0 +1,62 @@
+h1 {
+  font-size: var(--font-size-h1);
+  font-weight: var(--font-weight-heading);
+}
+
+h2 {
+  margin-top: 1.15em;
+  font-size: var(--font-size-h2);
+  font-weight: var(--font-weight-heading);
+  margin-bottom: 1em;
+
+}
+
+h3 {
+  font-size: var(--font-size-h3);
+  font-weight: var(--font-weight-heading);
+	margin-bottom: 1.15em;
+}
+
+h4 {
+  font-size: var(--font-size-h4);
+  font-weight: var(--font-weight-heading);
+}
+
+h5 {
+  font-size: var(--font-size-h5);
+  font-weight: var(--font-weight-heading);
+}
+
+h6 {
+  font-size: var(--font-size-h6);
+  font-weight: var(--font-weight-heading);
+}
+
+p {
+  font-size: var(--font-size-body);
+  font-weight: var(--font-weight-body);
+  margin-bottom: 1.15em;
+
+}
+
+.subtitle1 {
+  font-size: var(--font-size-subtitle1);
+  font-weight: var(--font-weight-body);
+}
+
+.subtitle2 {
+  font-size: var(--font-size-subtitle2);
+  font-weight: var(--font-weight-body);
+}
+
+.primary {
+  color: var(--font-primary);
+}
+
+.error {
+  color: var(--error);
+}
+
+.success {
+  color: var(--success);
+}

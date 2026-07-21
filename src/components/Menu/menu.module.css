@@ -1,0 +1,28 @@
+
+
+.menu {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  padding: 0.5rem 1rem;
+  background: var(--background-primary);
+  border: var(--bd);
+  border-radius: var(--br);
+}
+
+.menu a {
+  padding: 0.5rem 1rem;
+  color: var(--font-primary);
+  text-decoration: none;
+  border-radius: var(--br);
+  transition: background-color 0.2s;
+}
+
+.menu a:hover {
+  color:orange;
+}
+
+.menu a.active {
+  background: var(--link-primary);
+  color: white;
+}

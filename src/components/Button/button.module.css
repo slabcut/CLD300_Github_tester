@@ -1,0 +1,58 @@
+.text {
+  color: var(--font-primary);
+  background-color:transparent;
+  border:none;
+  transition: .3s;
+
+  &:hover {
+    cursor: pointer;
+    color: #33c5ff;
+  } 
+
+  &:active {
+    color: #33e3ff;
+  }
+
+}
+
+.contained {
+  border-radius: 5px;
+  padding: 5px 20px;
+  transition: .3s;
+  background-color: #33c5ff;
+  box-shadow:2px solid red;
+  border:none;
+  color: white;
+
+  &:hover {
+    cursor: pointer;
+    background-color: #33e3ff;
+  } 
+
+  &:active {
+    background-color: #338bff;
+  }
+
+}
+
+
+
+.outlined {
+    border: 1px solid #33e3ff;
+    color: var(--font-primary);
+    background-color:transparent;
+    border-radius: 5px;
+    padding: 5px 20px;
+    transition: .3s;
+
+    &:hover {
+      cursor: pointer;
+      background-color: #33e3ff;
+      color: white;
+  } 
+
+    &:active {
+      background-color: #338bff;
+    }
+}
+

@@ -1,0 +1,39 @@
+
+:root {
+  
+  --font: "Montserrat", sans-serif;
+  
+  --background-primary: #fdfdfd;
+  --background-secondary: #eeeeee;
+  --font-primary: #444444;
+  --font-secondary: #8e8e8e;
+  --border-primary: #dbdbdb;
+  --border-secondary:#efefef;
+  --link-primary: #0095f6;
+  --link-secondary: #b3dffc;
+  --error: #f64a00;
+  --success: #21f736;
+
+  --font-size-h1: 3rem;
+  --font-size-h2: 2rem;
+  --font-size-h3: 1.8rem;
+
+  --font-size-body: 1rem;
+  --font-size-subtitle1: 2.5rem;
+  --font-size-subtitle2: 2.5rem;
+
+  --font-weight-heading: 500;
+  --font-weight-body: 400;
+
+  --bd:1px solid var(--border-primary);
+  --br:3px;
+
+}
+
+.dark{
+  --background-primary: #282828;
+  --background-secondary: #3b3b3b;
+  --font-primary: #ffffff;
+  --font-secondary: #e6e6e6;
+  --border-primary: #494949;
+}

@@ -1,0 +1,15 @@
+.container{
+  display:flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items:center;
+  
+  height:200px;
+  margin:70px 10px 10px 10px;
+  padding:10px;
+
+  background-color: var(--background-primary);
+  border: var(--bd);
+  border-radius: var(--br);
+
+}
